@@ -1,0 +1,86 @@
+# About This Project
+
+This project is my customized and learning-focused version of a Pocket Tanks-style game.
+
+I did not create a completely new game from zero. Instead, I worked on understanding an existing artillery-style game structure and made minor changes to improve the visuals and learn how game modification works.
+
+Main Idea
+---------
+
+The main idea behind this project was to explore how small changes can affect the feel of a game.
+
+I focused on parts like:
+
+- Blast effects
+- Weapon visuals
+- Explosion appearance
+- Projectile impact feedback
+- Basic code understanding with AI help
+
+These changes may look small, but they helped me understand how different parts of a game are connected.
+
+Role of AI in This Project
+--------------------------
+
+AI was used as a learning assistant in this project.
+
+I used AI to help me:
+
+- Understand parts of the code
+- Find where weapon visuals are handled
+- Learn how blast effects work
+- Make minor tweaks safely
+- Improve documentation for the project
+- Understand how to present the project on GitHub
+
+This project helped me see that AI is useful not only for generating code, but also for learning, debugging, experimenting, and improving existing work.
+
+What This Project Taught Me
+---------------------------
+
+While working on this project, I learned:
+
+- How artillery-style games handle shooting mechanics
+- How projectiles and explosions are connected
+- How small visual changes can improve gameplay feel
+- How to document a project properly
+- How to use GitHub for presenting learning projects
+- How AI can support practical coding experiments
+
+Why This Project Matters to Me
+------------------------------
+
+This project may be small, but it is an important step in my coding journey. It shows that learning does not always mean building something huge from the beginning.
+
+Sometimes, understanding existing code, making small changes, testing them, and documenting the process can teach a lot.
+
+This project helped me gain more confidence in reading game code and experimenting with creative changes.
+
+Important Disclaimer
+--------------------
+
+This is a fan-style educational project inspired by Pocket Tanks-style gameplay. It is not an official Pocket Tanks game, update, remake, or release.
+
+All original names, concepts, and assets belong to their respective owners. This repository is only for educational learning and personal coding practice.
+
+Future Scope
+------------
+
+In future versions, I may try to add:
+
+- New custom weapons
+- More blast animations
+- Better sound effects
+- Improved UI
+- Custom tank skins
+- More maps
+- Better scoring system
+- AI opponent
+- Multiplayer improvements
+
+Final Thought
+-------------
+
+This project represents my effort to learn game development through experimentation. By using AI carefully and practically, I was able to make small improvements and understand the code better.
+
+It is a simple project, but it gave me useful experience in coding, creativity, game visuals, and documentation.

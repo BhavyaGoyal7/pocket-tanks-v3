@@ -1,0 +1,92 @@
+# How to Play
+
+This game follows a Pocket Tanks-style turn-based artillery battle system. Two tanks fight against each other by aiming and firing weapons across the map.
+
+The goal is simple: hit your opponent, score damage, and win the battle.
+
+Basic Objective
+---------------
+
+Each player controls one tank. Players take turns choosing weapons, adjusting their aim, setting power, and firing at the enemy tank.
+
+The player who deals more damage or defeats the opponent wins the game.
+
+Controls
+--------
+
+Controls may vary depending on the version of the project, but the general gameplay works like this:
+
+Action: Move Tank
+Description: Adjust your tank position if movement is enabled.
+
+Action: Aim Up / Down
+Description: Change the firing angle of your weapon.
+
+Action: Increase / Decrease Power
+Description: Control how far the weapon will travel.
+
+Action: Select Weapon
+Description: Choose the weapon you want to fire.
+
+Action: Fire
+Description: Launch the selected weapon.
+
+Action: End Turn
+Description: After firing, the turn moves to the other player.
+
+Gameplay Steps
+--------------
+
+1. Start the game.
+2. Player 1 gets the first turn.
+3. Choose a weapon from the available weapon list.
+4. Adjust the angle of the tank cannon.
+5. Set the power depending on the distance of the enemy tank.
+6. Fire the weapon.
+7. Watch the projectile travel and explode.
+8. Damage is calculated based on how close the blast is to the opponent.
+9. Player 2 then takes their turn.
+10. Repeat until the match ends.
+
+Tips for Playing
+----------------
+
+Try to observe how the projectile moves after every shot. If your shot falls short, increase the power. If it goes too far, reduce the power.
+
+Angle also matters a lot. A higher angle gives a curved shot, while a lower angle gives a more direct shot.
+
+Different weapons may have different blast effects, damage ranges, and visual styles. In this version, some blast and weapon visuals have been modified to make the impact feel better.
+
+Winning the Game
+----------------
+
+You can win by:
+
+- Reducing the opponent's health to zero
+- Scoring more damage by the end of the match
+- Playing more accurately than your opponent
+
+Visual Tweaks in This Version
+-----------------------------
+
+This version includes minor visual changes such as:
+
+- Improved blast appearance
+- Modified weapon impact effects
+- Better-looking explosion visuals
+- More noticeable projectile effects
+
+These changes do not completely change the core gameplay but make the game feel more polished and interesting.
+
+Best Way to Learn From This Project
+-----------------------------------
+
+While playing, also try to look at the code and understand:
+
+- Where the weapon is fired from
+- How the angle and power affect the projectile
+- Where the blast effect is created
+- How damage is calculated
+- How visuals are updated after impact
+
+This makes the game useful not only for playing but also for learning basic game development logic.
